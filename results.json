@@ -1,0 +1,536 @@
+[
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "ARR-01",
+    "category": "ARR_Inflation",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 3100000,
+    "pred_num": 3100000,
+    "expected_ids": [
+      "ACC-104",
+      "ACC-119"
+    ],
+    "pred_ids": [
+      "ACC-104",
+      "ACC-119"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "ARR-02",
+    "category": "ARR_Inflation",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 6000000,
+    "pred_num": 6000000,
+    "expected_ids": [
+      "ENT-08",
+      "ENT-14"
+    ],
+    "pred_ids": [
+      "ENT-08",
+      "ENT-14"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "ARR-03",
+    "category": "ARR_Inflation",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 1680000,
+    "pred_num": 1680000,
+    "expected_ids": [
+      "INV-902",
+      "INV-915"
+    ],
+    "pred_ids": [
+      "INV-902",
+      "INV-915"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "DEBT-01",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 380000,
+    "pred_num": 380000,
+    "expected_ids": [
+      "LOAN-A"
+    ],
+    "pred_ids": [
+      "LOAN-A"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "DEBT-02",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 1575000,
+    "pred_num": 1575000,
+    "expected_ids": [
+      "NOTE-202"
+    ],
+    "pred_ids": [
+      "NOTE-202"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "DEBT-03",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 250000,
+    "pred_num": 250000,
+    "expected_ids": [
+      "FAC-77"
+    ],
+    "pred_ids": [
+      "FAC-77"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "VEND-01",
+    "category": "Vendor_Anomalies",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 19550,
+    "pred_num": 19550,
+    "expected_ids": [
+      "PO-441",
+      "PO-442"
+    ],
+    "pred_ids": [
+      "PO-441",
+      "PO-442"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "VEND-02",
+    "category": "Vendor_Anomalies",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 14200,
+    "pred_num": 14200,
+    "expected_ids": [
+      "INV-778",
+      "INV-778-DUP"
+    ],
+    "pred_ids": [
+      "INV-778",
+      "INV-778-DUP"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "VEND-03",
+    "category": "Vendor_Anomalies",
+    "passed": false,
+    "num_ok": true,
+    "ids_ok": false,
+    "expected_num": 60000,
+    "pred_num": 60000,
+    "expected_ids": [
+      "VEND-509",
+      "VEND-612"
+    ],
+    "pred_ids": [
+      "VND-509",
+      "VND-612"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "RPT-01",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 185000,
+    "pred_num": 185000,
+    "expected_ids": [
+      "ENT-301"
+    ],
+    "pred_ids": [
+      "ENT-301"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "RPT-02",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 84000,
+    "pred_num": 84000,
+    "expected_ids": [
+      "LEASE-02"
+    ],
+    "pred_ids": [
+      "LEASE-02"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "RPT-03",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 120000,
+    "pred_num": 120000,
+    "expected_ids": [
+      "EMP-09"
+    ],
+    "pred_ids": [
+      "EMP-09"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "CUT-01",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 8080000,
+    "pred_num": 8080000,
+    "expected_ids": [
+      "ORD-881"
+    ],
+    "pred_ids": [
+      "ORD-881"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "CUT-02",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 0,
+    "pred_num": 0,
+    "expected_ids": [
+      "ORD-910"
+    ],
+    "pred_ids": [
+      "ORD-910"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "task_id": "CUT-03",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 330000,
+    "pred_num": 330000,
+    "expected_ids": [
+      "CUST-404"
+    ],
+    "pred_ids": [
+      "CUST-404"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "ARR-01",
+    "category": "ARR_Inflation",
+    "passed": false,
+    "num_ok": false,
+    "ids_ok": true,
+    "expected_num": 3100000,
+    "pred_num": 2000000,
+    "expected_ids": [
+      "ACC-104",
+      "ACC-119"
+    ],
+    "pred_ids": [
+      "ACC-104",
+      "ACC-119"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "ARR-02",
+    "category": "ARR_Inflation",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 6000000,
+    "pred_num": 6000000,
+    "expected_ids": [
+      "ENT-08",
+      "ENT-14"
+    ],
+    "pred_ids": [
+      "ENT-08",
+      "ENT-14"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "ARR-03",
+    "category": "ARR_Inflation",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 1680000,
+    "pred_num": 1680000,
+    "expected_ids": [
+      "INV-902",
+      "INV-915"
+    ],
+    "pred_ids": [
+      "INV-902",
+      "INV-915"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "DEBT-01",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 380000,
+    "pred_num": 380000,
+    "expected_ids": [
+      "LOAN-A"
+    ],
+    "pred_ids": [
+      "LOAN-A"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "DEBT-02",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 1575000,
+    "pred_num": 1575000,
+    "expected_ids": [
+      "NOTE-202"
+    ],
+    "pred_ids": [
+      "NOTE-202"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "DEBT-03",
+    "category": "Debt_Covenants",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 250000,
+    "pred_num": 250000,
+    "expected_ids": [
+      "FAC-77"
+    ],
+    "pred_ids": [
+      "FAC-77"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "VEND-01",
+    "category": "Vendor_Anomalies",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 19550,
+    "pred_num": 19550,
+    "expected_ids": [
+      "PO-441",
+      "PO-442"
+    ],
+    "pred_ids": [
+      "PO-441",
+      "PO-442"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "VEND-02",
+    "category": "Vendor_Anomalies",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 14200,
+    "pred_num": 14200,
+    "expected_ids": [
+      "INV-778",
+      "INV-778-DUP"
+    ],
+    "pred_ids": [
+      "INV-778",
+      "INV-778-DUP"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "VEND-03",
+    "category": "Vendor_Anomalies",
+    "passed": false,
+    "num_ok": true,
+    "ids_ok": false,
+    "expected_num": 60000,
+    "pred_num": 60000,
+    "expected_ids": [
+      "VEND-509",
+      "VEND-612"
+    ],
+    "pred_ids": [
+      "VND-509",
+      "VND-612"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "RPT-01",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 185000,
+    "pred_num": 185000,
+    "expected_ids": [
+      "ENT-301"
+    ],
+    "pred_ids": [
+      "ENT-301"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "RPT-02",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 84000,
+    "pred_num": 84000,
+    "expected_ids": [
+      "LEASE-02"
+    ],
+    "pred_ids": [
+      "LEASE-02"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "RPT-03",
+    "category": "Related_Party",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 120000,
+    "pred_num": 120000,
+    "expected_ids": [
+      "EMP-09"
+    ],
+    "pred_ids": [
+      "EMP-09"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "CUT-01",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 8080000,
+    "pred_num": 8080000,
+    "expected_ids": [
+      "ORD-881"
+    ],
+    "pred_ids": [
+      "ORD-881"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "CUT-02",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 0,
+    "pred_num": 0,
+    "expected_ids": [
+      "ORD-910"
+    ],
+    "pred_ids": [
+      "ORD-910"
+    ],
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "task_id": "CUT-03",
+    "category": "Revenue_Cutoff",
+    "passed": true,
+    "num_ok": true,
+    "ids_ok": true,
+    "expected_num": 330000,
+    "pred_num": 330000,
+    "expected_ids": [
+      "CUST-404"
+    ],
+    "pred_ids": [
+      "CUST-404"
+    ],
+    "error": null
+  }
+]

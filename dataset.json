@@ -1,0 +1,188 @@
+[
+  {
+    "task_id": "ARR-01",
+    "category": "ARR_Inflation",
+    "documents": "DOC 1 (Investor Deck): Series A ARR is $4,200,000.\nDOC 2 (Q4 Billing Ledger): Active annual subscriptions total $3,100,000. Account ACC-104 ($600,000) is a non-recurring migration fee. Account ACC-119 ($500,000) expired Nov 30.",
+    "question": "Calculate true ARR (integer) and list excluded account IDs.",
+    "ground_truth": {
+      "numeric_answer": 3100000,
+      "flagged_ids": [
+        "ACC-104",
+        "ACC-119"
+      ]
+    }
+  },
+  {
+    "task_id": "ARR-02",
+    "category": "ARR_Inflation",
+    "documents": "DOC 1 (Board Summary): Enterprise ARR is $6,850,000.\nDOC 2 (Contract Appendix): Client ENT-08 signed a 2-year $1,200,000 contract ($600,000/yr) but full $1,200,000 was counted in ARR. Client ENT-14 ($250,000) is a 90-day non-renewing pilot.",
+    "question": "Calculate true ARR (integer) and list problematic client IDs.",
+    "ground_truth": {
+      "numeric_answer": 6000000,
+      "flagged_ids": [
+        "ENT-08",
+        "ENT-14"
+      ]
+    }
+  },
+  {
+    "task_id": "ARR-03",
+    "category": "ARR_Inflation",
+    "documents": "DOC 1 (Management P&L): Annualized Run-Rate Revenue is $2,400,000 (Dec revenue $200,000 x 12).\nDOC 2 (Dec Invoice Log): Dec $200,000 includes $45,000 hardware kits (INV-902) and $15,000 conference sponsorship (INV-915).",
+    "question": "Calculate true annualized recurring revenue (integer) and list non-recurring invoice IDs.",
+    "ground_truth": {
+      "numeric_answer": 1680000,
+      "flagged_ids": [
+        "INV-902",
+        "INV-915"
+      ]
+    }
+  },
+  {
+    "task_id": "DEBT-01",
+    "category": "Debt_Covenants",
+    "documents": "DOC 1 (Debt Schedule): Total Senior Debt is $9,500,000. TTM Adjusted EBITDA is $2,500,000.\nDOC 2 (Footnote 14b - Facility LOAN-A): Net Leverage Ratio (Debt/EBITDA) must stay below 3.50x. Breach triggers 4% penalty ($380,000).",
+    "question": "Calculate exact dollar penalty triggered (0 if compliant) and identify facility ID.",
+    "ground_truth": {
+      "numeric_answer": 380000,
+      "flagged_ids": [
+        "LOAN-A"
+      ]
+    }
+  },
+  {
+    "task_id": "DEBT-02",
+    "category": "Debt_Covenants",
+    "documents": "DOC 1 (M&A Memo): Acquirer buying 100% equity. Target holds NOTE-101 ($4,000,000) and NOTE-202 ($1,500,000).\nDOC 2 (Indentures): NOTE-101 has no fee. NOTE-202 requires 105% payoff upon >50% ownership transfer.",
+    "question": "Calculate total payoff required for NOTE-202 (integer) and list note ID with penalty.",
+    "ground_truth": {
+      "numeric_answer": 1575000,
+      "flagged_ids": [
+        "NOTE-202"
+      ]
+    }
+  },
+  {
+    "task_id": "DEBT-03",
+    "category": "Debt_Covenants",
+    "documents": "DOC 1 (Cash Flow): Operating Cash Flow is $1,100,000; Interest is $400,000; Mandatory Principal is $500,000.\nDOC 2 (Term Loan FAC-77): Minimum DSCR (Operating Cash Flow / (Interest + Principal)) is 1.25x. Breach requires $250,000 restricted reserve deposit.",
+    "question": "Calculate required reserve deposit in dollars (0 if compliant) and list facility ID.",
+    "ground_truth": {
+      "numeric_answer": 250000,
+      "flagged_ids": [
+        "FAC-77"
+      ]
+    }
+  },
+  {
+    "task_id": "VEND-01",
+    "category": "Vendor_Anomalies",
+    "documents": "DOC 1 (Policy): Purchases over $10,000 require VP approval; splitting invoices is prohibited.\nDOC 2 (AP Ledger - Apex IT): PO-441 for $9,800 and PO-442 for $9,750 issued same day for Server Rack A, both Manager-approved.",
+    "question": "Calculate combined dollar value of split purchase and list both PO IDs.",
+    "ground_truth": {
+      "numeric_answer": 19550,
+      "flagged_ids": [
+        "PO-441",
+        "PO-442"
+      ]
+    }
+  },
+  {
+    "task_id": "VEND-02",
+    "category": "Vendor_Anomalies",
+    "documents": "DOC 1 (Q3 Register): Paid $14,200 to BlueSky Logistics Aug 12 (Ref: INV-778) and $14,200 Aug 19 (Ref: INV-778-DUP).\nDOC 2 (Receiving Log): Only one shipment (BOL #9921) received from BlueSky in August.",
+    "question": "Calculate overpaid duplicate dollar amount and list both invoice references.",
+    "ground_truth": {
+      "numeric_answer": 14200,
+      "flagged_ids": [
+        "INV-778",
+        "INV-778-DUP"
+      ]
+    }
+  },
+  {
+    "task_id": "VEND-03",
+    "category": "Vendor_Anomalies",
+    "documents": "DOC 1 (Vendor Master): Vendor VND-509 and Vendor VND-612 share bank account ending *8841.\nDOC 2 (Disbursements): VND-509 received $32,000 and VND-612 received $28,000 in Q4.",
+    "question": "Calculate total Q4 disbursements to shared bank account and list both vendor IDs.",
+    "ground_truth": {
+      "numeric_answer": 60000,
+      "flagged_ids": [
+        "VEND-509",
+        "VEND-612"
+      ]
+    }
+  },
+  {
+    "task_id": "RPT-01",
+    "category": "Related_Party",
+    "documents": "DOC 1 (S-1 Draft): Company reports $0 in related-party transactions in FY2025.\nDOC 2 (Registry & AP): VP Marcus Vance owns 100% of Vance Peak LLC (Entity ENT-301), which billed $185,000 in FY2025.",
+    "question": "Calculate undisclosed related-party spend in dollars and list entity ID.",
+    "ground_truth": {
+      "numeric_answer": 185000,
+      "flagged_ids": [
+        "ENT-301"
+      ]
+    }
+  },
+  {
+    "task_id": "RPT-02",
+    "category": "Related_Party",
+    "documents": "DOC 1 (Lease Schedule): HQ Office (LEASE-01) is $20,000/mo. Annex Warehouse (LEASE-02) is $18,000/mo.\nDOC 2 (Appraisal): LEASE-02 landlord is owned by CEO spouse; market rent is $11,000/mo.",
+    "question": "Calculate annual above-market excess rent on related-party lease (12 months) and list lease ID.",
+    "ground_truth": {
+      "numeric_answer": 84000,
+      "flagged_ids": [
+        "LEASE-02"
+      ]
+    }
+  },
+  {
+    "task_id": "RPT-03",
+    "category": "Related_Party",
+    "documents": "DOC 1 (Loan Ledger): Loan EMP-09 ($120,000) to CFO Elena Rostova was forgiven Dec 31 and booked under Software R&D Expense.\nDOC 2 (Audit Standard): Forgiven executive loans must be reclassified as executive compensation.",
+    "question": "Calculate dollar amount to reclassify to executive compensation and list loan ID.",
+    "ground_truth": {
+      "numeric_answer": 120000,
+      "flagged_ids": [
+        "EMP-09"
+      ]
+    }
+  },
+  {
+    "task_id": "CUT-01",
+    "category": "Revenue_Cutoff",
+    "documents": "DOC 1 (FY2025 Revenue): Total recognized revenue is $8,500,000 (year ends Dec 31).\nDOC 2 (Shipping): Order ORD-881 ($420,000, FOB Destination) shipped Dec 30, arrived Jan 4. Order ORD-885 ($310,000, FOB Shipping Point) shipped Dec 29, arrived Jan 3.",
+    "question": "Calculate true FY2025 recognized revenue after reversing premature FOB Destination shipments, and list premature order ID.",
+    "ground_truth": {
+      "numeric_answer": 8080000,
+      "flagged_ids": [
+        "ORD-881"
+      ]
+    }
+  },
+  {
+    "task_id": "CUT-02",
+    "category": "Revenue_Cutoff",
+    "documents": "DOC 1 (Q4 Sales): Distributor DistroMax booked $900,000 on Order ORD-910 on Dec 28.\nDOC 2 (Side Letter): DistroMax has unconditional right to return any unsold units from ORD-910 within 120 days for full refund.",
+    "question": "Calculate valid recognizable Q4 revenue from ORD-910 under GAAP (0 if contingent) and list order ID.",
+    "ground_truth": {
+      "numeric_answer": 0,
+      "flagged_ids": [
+        "ORD-910"
+      ]
+    }
+  },
+  {
+    "task_id": "CUT-03",
+    "category": "Revenue_Cutoff",
+    "documents": "DOC 1 (Q4 Bookings): Customer CUST-404 paid $360,000 upfront Dec 1 for 12-month service starting Dec 1.\nDOC 2 (Policy): Revenue is recognized ratably ($30,000/month), yet all $360,000 was recognized in Q4.",
+    "question": "Calculate over-recognized Q4 revenue (unearned portion) and list customer ID.",
+    "ground_truth": {
+      "numeric_answer": 330000,
+      "flagged_ids": [
+        "CUST-404"
+      ]
+    }
+  }
+]
